@@ -1,99 +1,101 @@
 # Joan Villalonga Llauger
 
-**Postdoctoral Researcher in Physical Oceanography**  
+**Investigador postdoctoral en Oceanografia Física**  
 Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)
 
-Email: [joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es) 
+[**Català**](./index.md) | [English](./index_en.md)
+
+Correu electrònic: [joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es)
 
 ORCID: [0000-0002-3502-1042](https://orcid.org/0000-0002-3502-1042)
 
 ---
 
-## About me
+## Sobre mi
 
-I am a physical oceanographer working on the dynamics and variability of the ocean, with a particular focus on the Western Mediterranean. My research combines observational analysis, numerical modelling, oceanographic instrumentation and machine-learning techniques to investigate ocean processes across different spatial and temporal scales.
+Soc oceanògraf físic i treballo en l'estudi de la dinàmica i la variabilitat de l'oceà, amb una atenció especial a la Mediterrània occidental. La meva recerca combina l'anàlisi de dades observacionals, la modelització numèrica, el desenvolupament d'instrumentació oceanogràfica i les tècniques d'aprenentatge automàtic per investigar els processos oceànics a diferents escales espacials i temporals.
 
-I obtained my PhD in Physics from the University of the Balearic Islands (UIB) in April 2026. My doctoral research focused on meteotsunamis in the Western Mediterranean, investigating their generation mechanisms and oceanic response through high-frequency sea-level and atmospheric-pressure observations, observational networks and numerical simulations.
+Vaig obtenir el doctorat en Física a la Universitat de les Illes Balears (UIB) l'abril de 2026. La meva recerca doctoral es va centrar en els meteotsunamis a la Mediterrània occidental i va abordar els seus mecanismes de generació i la resposta oceànica mitjançant l'anàlisi d'observacions d'alta freqüència del nivell de la mar i de la pressió atmosfèrica, el desenvolupament de xarxes d'observació i les simulacions numèriques.
 
-I am currently a postdoctoral researcher at the Centro Oceanográfico de Baleares (IEO-CSIC), working within the **DOMOMED project**, which aims to develop new-generation ocean models to assess climate change in the Mediterranean Sea. My current research also explores machine-learning approaches for reconstructing subsurface temperature and salinity fields from surface observations.
+Actualment soc investigador postdoctoral al Centro Oceanográfico de Baleares (IEO-CSIC), on treballo en el marc del projecte **DOMOMED**, que té com a objectiu desenvolupar models oceànics de nova generació per avaluar el canvi climàtic a la Mediterrània. La meva recerca actual també explora l'ús de tècniques d'aprenentatge automàtic per reconstruir els camps subsuperficials de temperatura i salinitat a partir d'observacions superficials.
 
-## Research interests
+## Interessos de recerca
 
-- **Physical oceanography:** Ocean dynamics and variability in the Mediterranean Sea.
-- **Sea level and meteotsunamis:** High-frequency sea-level variability, atmospheric forcing and coastal extreme events.
-- **Ocean modelling:** Numerical simulations of ocean dynamics and atmosphere–ocean interactions.
-- **Machine learning:** Neural networks for ocean-state reconstruction and the inference of subsurface temperature and salinity profiles.
-- **Oceanographic instrumentation:** Development of low-cost, open-source sensors and observational networks.
-- **Coastal monitoring and citizen science:** Technological development and educational initiatives for coastal environmental monitoring.
+- **Oceanografia física:** Dinàmica i variabilitat oceànica a la Mediterrània.
+- **Nivell de la mar i meteotsunamis:** Variabilitat del nivell de la mar d'alta freqüència, forçament atmosfèric i esdeveniments extrems costaners.
+- **Modelització oceànica:** Simulacions numèriques de la dinàmica oceànica i de les interaccions entre l'atmosfera i l'oceà.
+- **Aprenentatge automàtic:** Xarxes neuronals per a la reconstrucció de l'estat oceànic i la inferència de perfils subsuperficials de temperatura i salinitat.
+- **Instrumentació oceanogràfica:** Desenvolupament de sensors i xarxes d'observació de baix cost i de codi obert.
+- **Monitoratge costaner i ciència ciutadana:** Desenvolupament tecnològic i iniciatives educatives per al seguiment ambiental de la costa.
 
-## Professional experience
+## Experiència professional
 
-| Period | Position | Institution |
+| Període | Posició | Institució |
 |---|---|---|
-| 2026–present | Postdoctoral Researcher | Instituto Español de Oceanografía (IEO-CSIC) |
-| 2022–2026 | PhD Candidate (FPI CAIB) | Universitat de les Illes Balears |
-| 2021–2022 | Research Assistant – UNCHAIN project | Centro Oceanográfico de Baleares (IEO-CSIC) |
-| 2020–2021 | Research Assistant – VENOM project | Universitat de les Illes Balears |
-| 2019–2020 | Research Collaborator | Universitat Politècnica de Catalunya |
+| 2026–actualitat | Investigador postdoctoral | Instituto Español de Oceanografía (IEO-CSIC) |
+| 2022–2026 | Investigador predoctoral (FPI CAIB) | Universitat de les Illes Balears |
+| 2021–2022 | Investigador contractat – projecte UNCHAIN | Centro Oceanográfico de Baleares (IEO-CSIC) |
+| 2020–2021 | Investigador contractat – projecte VENOM | Universitat de les Illes Balears |
+| 2019–2020 | Estudiant col·laborador | Universitat Politècnica de Catalunya |
 
-## International research stays
+## Estades de recerca internacionals
 
-- **2026 – University of Liège (Belgium):** Collaboration with the GeoHydrodynamics and Environment Research group (GHER), working with Dr Alexander Bart on convolutional neural networks for reconstructing Mediterranean temperature and salinity profiles from surface observations.
-- **2026 – Texas A&M University (USA):** Collaboration with Prof. Philip L.-F. Liu on the physical mechanisms responsible for meteotsunami generation in the port of Vilanova i la Geltrú.
-- **2023 – LEGOS, Toulouse (France):** Research stay with Dr Patrick Marsaleix, working on the application of the SYMPHONIE ocean model to meteotsunami simulations.
+- **2026 – Universitat de Lieja (Bèlgica):** Col·laboració amb el grup GeoHydrodynamics and Environment Research (GHER), amb el Dr. Alexander Bart, en el desenvolupament de xarxes neuronals convolucionals per inferir perfils de temperatura i salinitat de la Mediterrània a partir d'observacions superficials.
+- **2026 – Texas A&M University (Estats Units):** Col·laboració amb el professor Philip L.-F. Liu per investigar els mecanismes físics responsables de la generació de meteotsunamis al port de Vilanova i la Geltrú.
+- **2023 – LEGOS, Tolosa (França):** Estada de recerca amb el Dr. Patrick Marsaleix, centrada en l'aplicació del model oceànic SYMPHONIE a les simulacions de meteotsunamis.
 
-## Education
+## Formació acadèmica
 
-| Year | Degree | Institution |
+| Any | Titulació | Institució |
 |---|---|---|
-| 2026 | PhD in Physics | Universitat de les Illes Balears |
-| 2021 | MSc in Advanced Physics and Applied Mathematics | Universitat de les Illes Balears |
-| 2020 | BSc in Physics Engineering | Universitat Politècnica de Catalunya |
+| 2026 | Doctorat en Física | Universitat de les Illes Balears |
+| 2021 | Màster en Física Avançada i Matemàtica Aplicada | Universitat de les Illes Balears |
+| 2020 | Grau en Enginyeria Física | Universitat Politècnica de Catalunya |
 
-## Research projects
+## Projectes de recerca
 
-- **DOMOMED (2025–2029):** Developing New Generation Ocean Models to Assess Climate Change in the Mediterranean Sea. Instituto Español de Oceanografía (IEO-CSIC).
-- **VENOM (2019–2022):** Variabilidad Espacial del Nivel del Mar en el Mediterráneo occidental. Development and implementation of an ultra-dense tide-gauge network in the Balearic Islands.
-- **DECIMATE (2021–2022):** Descubriendo el medio marino con tecnología de bajo coste. Development of low-cost oceanographic instrumentation and coastal monitoring activities.
-- **COASTWAVE-UNESCO (2023–):** Research contract led by Gabriel Jordà.
+- **DOMOMED (2025–2029):** *Developing New Generation Ocean Models to Assess Climate Change in the Mediterranean Sea*. Instituto Español de Oceanografía (IEO-CSIC).
+- **VENOM (2019–2022):** *Variabilidad Espacial del Nivel del Mar en el Mediterráneo occidental*. Desenvolupament i implementació d'una xarxa mareogràfica d'alta densitat a les Illes Balears.
+- **DECIMATE (2021–2022):** *Descubriendo el medio marino con tecnología de bajo coste*. Desenvolupament d'instrumentació oceanogràfica de baix cost i activitats de monitoratge costaner.
+- **COASTWAVE-UNESCO (2023–):** Contracte de recerca dirigit per Gabriel Jordà.
 
-## Scientific publications
+## Publicacions científiques
 
-1. **Villalonga, J.**, Pascual, J., Puigdefàbregas, J., Gomis, D., & Jordà, G. (2026). Meteotsunamis in the Western Mediterranean: A regional analysis from high-frequency sea level observations. *Natural Hazards*, 122.
+1. **Villalonga, J.**, Pascual, J., Puigdefàbregas, J., Gomis, D. i Jordà, G. (2026). Meteotsunamis in the Western Mediterranean: A regional analysis from high-frequency sea level observations. *Natural Hazards*, 122.
 
-2. **Villalonga, J.**, Monserrat, S., Gomis, D., & Jordà, G. (2024). Observational characterization of atmospheric disturbances generating meteotsunamis in the Balearic Islands. *Journal of Geophysical Research: Oceans*. [https://doi.org/10.1029/2024JC020910](https://doi.org/10.1029/2024JC020910)
+2. **Villalonga, J.**, Monserrat, S., Gomis, D. i Jordà, G. (2024). Observational characterization of atmospheric disturbances generating meteotsunamis in the Balearic Islands. *Journal of Geophysical Research: Oceans*. [https://doi.org/10.1029/2024JC020910](https://doi.org/10.1029/2024JC020910)
 
-3. **Villalonga, J.**, Amores, À., Monserrat, S., Marcos, M., Gomis, D., & Jordà, G. (2023). Observational study of the heterogeneous global meteotsunami generated after the Hunga Tonga-Hunga Ha'apai Volcano eruption. *Scientific Reports*. [https://doi.org/10.1038/s41598-023-35800-6](https://doi.org/10.1038/s41598-023-35800-6)
+3. **Villalonga, J.**, Amores, À., Monserrat, S., Marcos, M., Gomis, D. i Jordà, G. (2023). Observational study of the heterogeneous global meteotsunami generated after the Hunga Tonga-Hunga Ha'apai Volcano eruption. *Scientific Reports*. [https://doi.org/10.1038/s41598-023-35800-6](https://doi.org/10.1038/s41598-023-35800-6)
 
-4. Amores, A., Monserrat, S., Marcos, M., Argüeso, D., **Villalonga, J.**, Jordà, G., & Gomis, D. (2022). Modeling Atmospheric Waves from Hunga Tonga-Hunga Ha'apai. *Eos, Transactions American Geophysical Union*.
+4. Amores, A., Monserrat, S., Marcos, M., Argüeso, D., **Villalonga, J.**, Jordà, G. i Gomis, D. (2022). Modeling Atmospheric Waves from Hunga Tonga-Hunga Ha'apai. *Eos, Transactions American Geophysical Union*.
 
-5. Amores, A., Monserrat, S., Marcos, M., Argüeso, D., **Villalonga, J.**, Jordà, G., & Gomis, D. (2022). Numerical simulation of atmospheric Lamb waves generated by the 2022 Hunga-Tonga volcanic eruption. *Geophysical Research Letters*.
+5. Amores, A., Monserrat, S., Marcos, M., Argüeso, D., **Villalonga, J.**, Jordà, G. i Gomis, D. (2022). Numerical simulation of atmospheric Lamb waves generated by the 2022 Hunga-Tonga volcanic eruption. *Geophysical Research Letters*.
 
-## Conference contributions
+## Contribucions a congressos
 
-Selected presentations at international scientific conferences:
+Selecció de comunicacions presentades en congressos científics internacionals:
 
 - **2026 – 39th International Conference on Coastal Engineering (ICCE):** Vilanova i la Geltrú, a new meteotsunami hot spot in the Western Mediterranean.
 - **2025 – European Geosciences Union General Assembly (EGU):** Meteotsunamis in the Western Mediterranean: Regional analysis from high-frequency sea-level observations.
-- **2024 – 3rd World Conference on Meteotsunamis:** Regional analysis of meteotsunamis in the Western Mediterranean.
+- **2024 – 3rd World Conference on Meteotsunamis:** Anàlisi regional dels meteotsunamis a la Mediterrània occidental.
 - **2024 – 11th International Workshop on Marine Technology (MARTECH):** LoCOS-Wave: A Low-Cost Open-Source Pressure Gauge for Measuring Sea Waves.
 - **2024 – European Geosciences Union General Assembly (EGU):** Influence of spatially correlated noise in the generation of meteotsunamis in Ciutadella.
 - **2023 – CLIVAR: Towards an Integrated View of Climate:** A 30-year record of meteotsunami events on the eastern Iberian coast.
-- **2023 – 2nd EuroSea Tide Gauge Network Workshop:** Implementation of a low-cost ultra-dense tide-gauge network in the Balearic Islands (VENOM Network).
-- **2022 – 2nd World Conference on Meteotsunamis:** Observational characterization of meteotsunami triggering in the Balearic Islands from an ultra-dense observational network.
+- **2023 – 2nd EuroSea Tide Gauge Network Workshop:** Implementació d'una xarxa mareogràfica de baix cost i alta densitat a les Illes Balears (xarxa VENOM).
+- **2022 – 2nd World Conference on Meteotsunamis:** Caracterització observacional dels mecanismes d'activació dels meteotsunamis a les Illes Balears a partir d'una xarxa d'observació d'alta densitat.
 
-## Instrumentation and outreach
+## Instrumentació i divulgació
 
-I have participated in the development and deployment of low-cost oceanographic instruments and high-resolution observational networks for coastal monitoring.
+He participat en el desenvolupament i desplegament d'instruments oceanogràfics de baix cost i de xarxes d'observació d'alta resolució per al monitoratge costaner.
 
-Notable contributions include:
+Entre les contribucions més destacades hi ha:
 
-- **LoCOS-Wave:** Development of a low-cost, open-source bottom-pressure wave gauge for measuring sea-wave characteristics.
-- **VENOM network:** Implementation of an ultra-dense tide-gauge network in the Balearic Islands for high-frequency sea-level monitoring.
-- **SECOSTA:** Participation in a citizen-science initiative promoting coastal monitoring and ocean literacy in secondary schools through low-cost, open-source oceanographic instrumentation.
+- **LoCOS-Wave:** Desenvolupament d'un sensor de pressió de fons de baix cost i de codi obert per mesurar les característiques de l'onatge.
+- **Xarxa VENOM:** Implementació d'una xarxa mareogràfica d'alta densitat a les Illes Balears per al monitoratge del nivell de la mar d'alta freqüència.
+- **SECOSTA:** Participació en una iniciativa de ciència ciutadana que promou el monitoratge costaner i la cultura oceànica als centres d'educació secundària mitjançant instruments oceanogràfics de baix cost i de codi obert.
 
-These activities combine scientific research, technological development, field observations and knowledge transfer.
+Aquestes activitats combinen recerca científica, desenvolupament tecnològic, observacions de camp i transferència de coneixement.
 
 ---
 
-*Last updated: November 2026*
+*Darrera actualització: novembre de 2026*
