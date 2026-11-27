@@ -3,7 +3,9 @@
 **Postdoctoral Researcher in Physical Oceanography**  
 Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)
 
-[joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es) · [ORCID: ****](https://orcid.org/joan.villalonga@ieo.csic.es)
+Email: [joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es) 
+
+ORCID: [0000-0002-3502-1042](https://orcid.org/0000-0002-3502-1042)
 
 ---
 
