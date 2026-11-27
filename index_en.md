@@ -1,9 +1,9 @@
 # Joan Villalonga Llauger
 
 **Postdoctoral Researcher in Physical Oceanography**  
-Centro Oceanográfico de Baleares – Instituto Español de Oceanográfico (IEO-CSIC)
+Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)
 
-[**Català**](./index.md) | **English**
+[**Català**](/) | **English**
 
 Email: [joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es)
 
