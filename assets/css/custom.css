@@ -1,0 +1,129 @@
+/* Modern academic portfolio — Joan Villalonga Llauger */
+:root {
+  --ink: #172b3a;
+  --muted: #627586;
+  --accent: #087f8c;
+  --accent-dark: #075d68;
+  --paper: #f4f7f8;
+  --line: #dce5e9;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+main, .main-content, #main_content, .page-content, .wrapper {
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+}
+main, .main-content, #main_content, .page-content {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: clamp(24px, 5vw, 64px);
+  margin-top: 36px;
+  margin-bottom: 48px;
+  box-shadow: 0 18px 55px rgba(24, 53, 68, .07);
+}
+h1 {
+  color: #fff !important;
+  background: linear-gradient(120deg, #102d40 0%, #075d68 100%);
+  border-radius: 16px;
+  padding: 38px 42px 12px;
+  margin: 0 0 0 !important;
+  font-size: clamp(2.1rem, 5vw, 3.2rem) !important;
+  letter-spacing: -.045em;
+  line-height: 1.1;
+}
+h1 + p {
+  background: linear-gradient(120deg, #102d40 0%, #075d68 100%);
+  color: #d7eef0;
+  padding: 8px 42px 8px;
+  margin: 0 !important;
+  font-size: 1.08rem;
+}
+h1 + p strong { color: #fff; }
+h1 + p + p {
+  background: linear-gradient(120deg, #102d40 0%, #075d68 100%);
+  color: #d7eef0;
+  padding: 8px 42px 24px;
+  margin: 0 0 26px !important;
+  border-radius: 0 0 16px 16px;
+  font-size: .92rem;
+}
+h1 + p + p a {
+  display: inline-block;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 999px;
+  padding: 3px 12px;
+  margin-right: 8px;
+  text-decoration: none;
+}
+h2 {
+  color: var(--ink);
+  font-size: 1.42rem;
+  letter-spacing: -.025em;
+  margin-top: 2.8rem;
+  padding-bottom: .65rem;
+  border-bottom: 1px solid var(--line);
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 3px;
+  background: var(--accent);
+  margin-bottom: -11px;
+  position: relative;
+  top: 12px;
+}
+p, li { color: #344b5b; }
+a { color: var(--accent-dark); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #0796a5; }
+strong { color: #19384a; }
+ul, ol { padding-left: 1.35rem; }
+li { padding-left: .2rem; margin: .45rem 0; }
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: .92rem;
+  display: table;
+}
+th {
+  background: #eaf3f4;
+  color: #183b4b;
+  text-align: left;
+  font-weight: 650;
+}
+th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+tr:nth-child(even) td { background: #f8fafb; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+blockquote {
+  border-left: 3px solid var(--accent);
+  background: #f0f7f7;
+  padding: 12px 18px;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  main, .main-content, #main_content, .page-content {
+    margin: 12px;
+    padding: 20px;
+    border-radius: 14px;
+  }
+  h1 { padding: 28px 22px 10px; }
+  h1 + p { padding: 8px 22px; }
+  h1 + p + p { padding: 8px 22px 20px; }
+  table { font-size: .82rem; }
+  th, td { padding: 9px 8px; }
+}
