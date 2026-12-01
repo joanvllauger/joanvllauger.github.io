@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="/assets/css/custom.css">
+
 # Joan Villalonga Llauger
 
 **Postdoctoral Researcher in Physical Oceanography**  
