@@ -1,17 +1,20 @@
-<link rel="stylesheet" href="/assets/css/custom.css">
-
-# Joan Villalonga Llauger
-
-**Postdoctoral Researcher in Physical Oceanography**  
-Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)
-
-[**Català**](/) | **English**
-
-Email: [joan.villalonga@ieo.csic.es](mailto:joan.villalonga@ieo.csic.es)
-
-ORCID: [0000-0002-3502-1042](https://orcid.org/0000-0002-3502-1042)
-
 ---
+layout: default
+title: Joan Villalonga Llauger
+lang: en
+---
+
+<header class="profile-header">
+  <h1>Joan Villalonga Llauger</h1>
+  <p class="profile-role"><strong>Postdoctoral Researcher in Physical Oceanography</strong><br>
+  Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)</p>
+  <nav class="language-switcher" aria-label="Language">
+    <a href="/">Català</a>
+    <a class="active" href="/index_en.html" aria-current="page">English</a>
+  </nav>
+  <p class="profile-contact">Email: <a href="mailto:joan.villalonga@ieo.csic.es">joan.villalonga@ieo.csic.es</a></p>
+  <p class="profile-contact">ORCID: <a href="https://orcid.org/0000-0002-3502-1042">0000-0002-3502-1042</a></p>
+</header>
 
 ## About me
 

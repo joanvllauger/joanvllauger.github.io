@@ -31,46 +31,48 @@ main, .main-content, #main_content, .page-content {
   box-shadow: 0 18px 55px rgba(24, 53, 68, .07);
 }
 /* Profile header: keep the title, affiliation, language and contact details together. */
-h1 {
-  color: #fff !important;
+.profile-header {
   background: linear-gradient(120deg, #102d40 0%, #075d68 100%);
-  border-radius: 18px 18px 0 0;
-  padding: 42px 48px 12px;
+  border-radius: 18px;
+  color: #d7eef0;
+  margin: 0 0 2rem;
+  overflow: hidden;
+}
+.profile-header h1 {
+  color: #fff !important;
+  padding: 42px 48px 8px;
   margin: 0 !important;
   font-size: clamp(2.1rem, 5vw, 3.2rem) !important;
   letter-spacing: -.045em;
   line-height: 1.1;
+  border: 0;
 }
-h1 + p,
-h1 + p + p,
-h1 + p + p + p,
-h1 + p + p + p + p {
-  background: linear-gradient(120deg, #102d40 0%, #075d68 100%);
+.profile-header p {
   color: #d7eef0;
   margin: 0 !important;
-  padding: 7px 48px;
+  padding: 6px 48px;
 }
-h1 + p {
-  padding-top: 9px;
+.profile-header .profile-role {
+  padding-top: 6px;
   font-size: 1.08rem;
 }
-h1 + p strong { color: #fff; }
-h1 + p + p {
-  padding-top: 14px;
-}
-h1 + p + p + p,
-h1 + p + p + p + p {
+.profile-header .profile-role strong { color: #fff; }
+.profile-header .profile-contact {
   font-size: .94rem;
 }
-h1 + p + p + p + p {
+.profile-header .profile-contact:last-child {
   padding-bottom: 28px;
-  border-radius: 0 0 18px 18px;
 }
-h1 ~ p a {
+.profile-header a {
   color: #fff !important;
   text-decoration-color: rgba(255,255,255,.55);
 }
-h1 + p + p a {
+.language-switcher {
+  display: flex;
+  gap: 8px;
+  padding: 10px 48px 6px;
+}
+.language-switcher a {
   display: inline-block;
   color: #fff !important;
   border: 1px solid rgba(255,255,255,.35);
@@ -78,6 +80,10 @@ h1 + p + p a {
   padding: 3px 12px;
   margin-right: 8px;
   text-decoration: none;
+}
+.language-switcher a.active {
+  background: rgba(255, 255, 255, .16);
+  border-color: rgba(255, 255, 255, .7);
 }
 
 h2 {
@@ -136,9 +142,11 @@ blockquote {
     padding: 20px;
     border-radius: 14px;
   }
-  h1 { padding: 30px 24px 10px; border-radius: 14px 14px 0 0; }
-  h1 + p, h1 + p + p, h1 + p + p + p, h1 + p + p + p + p { padding-left: 24px; padding-right: 24px; }
-  h1 + p + p + p + p { padding-bottom: 22px; border-radius: 0 0 14px 14px; }
+  .profile-header { border-radius: 14px; }
+  .profile-header h1 { padding: 30px 24px 8px; border-radius: 14px 14px 0 0; }
+  .profile-header p { padding-left: 24px; padding-right: 24px; }
+  .language-switcher { padding-left: 24px; padding-right: 24px; }
+  .profile-header .profile-contact:last-child { padding-bottom: 22px; }
   table { font-size: .82rem; }
   th, td { padding: 9px 8px; }
 }
