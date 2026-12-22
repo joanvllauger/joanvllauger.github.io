@@ -4,18 +4,6 @@ title: Joan Villalonga Llauger
 lang: ca
 ---
 
-<header class="profile-header">
-  <h1>Joan Villalonga Llauger</h1>
-  <p class="profile-role"><strong>Investigador postdoctoral en Oceanografia Física</strong><br>
-  Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)</p>
-  <nav class="language-switcher" aria-label="Idioma">
-    <a class="active" href="./" aria-current="page">Català</a>
-    <a href="/index_en.html">English</a>
-  </nav>
-  <p class="profile-contact">Correu electrònic: <a href="mailto:joan.villalonga@ieo.csic.es">joan.villalonga@ieo.csic.es</a></p>
-  <p class="profile-contact">ORCID: <a href="https://orcid.org/0000-0002-3502-1042">0000-0002-3502-1042</a></p>
-</header>
-
 ## Sobre mi
 
 Soc oceanògraf físic i treballo en l'estudi de la dinàmica i la variabilitat de l'oceà, amb una atenció especial a la Mediterrània occidental. La meva recerca combina l'anàlisi de dades observacionals, la modelització numèrica, el desenvolupament d'instrumentació oceanogràfica i les tècniques d'aprenentatge automàtic per investigar els processos oceànics a diferents escales espacials i temporals.

@@ -8,6 +8,32 @@
   </head>
   <body>
     <main class="main-content">
+      <header class="profile-header">
+        <div class="profile-copy">
+        <h1>Joan Villalonga Llauger</h1>
+        {% if page.lang == 'en' %}
+        <p class="profile-role"><strong>Postdoctoral Researcher in Physical Oceanography</strong><br>
+        Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)</p>
+        <nav class="language-switcher" aria-label="Language">
+          <a href="/">Català</a>
+          <a class="active" href="/index_en.html" aria-current="page">English</a>
+        </nav>
+        <p class="profile-contact">Email: <a href="mailto:joan.villalonga@ieo.csic.es">joan.villalonga@ieo.csic.es</a></p>
+        <button class="pdf-export" type="button" onclick="window.print()">Download PDF</button>
+        {% else %}
+        <p class="profile-role"><strong>Investigador postdoctoral en Oceanografia Física</strong><br>
+        Centro Oceanográfico de Baleares – Instituto Español de Oceanografía (IEO-CSIC)</p>
+        <nav class="language-switcher" aria-label="Idioma">
+          <a class="active" href="/" aria-current="page">Català</a>
+          <a href="/index_en.html">English</a>
+        </nav>
+        <p class="profile-contact">Correu electrònic: <a href="mailto:joan.villalonga@ieo.csic.es">joan.villalonga@ieo.csic.es</a></p>
+        <button class="pdf-export" type="button" onclick="window.print()">Descarrega el PDF</button>
+        {% endif %}
+        <p class="profile-contact">ORCID: <a href="https://orcid.org/0000-0002-3502-1042">0000-0002-3502-1042</a></p>
+        </div>
+        <img class="profile-photo" src="{{ '/foto_CV_2026_a.jpg' | relative_url }}" alt="Joan Villalonga Llauger">
+      </header>
       {{ content }}
     </main>
   </body>
