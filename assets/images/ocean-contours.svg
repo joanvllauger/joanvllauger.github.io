@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs>
+    <linearGradient id="sea" x1="140" y1="170" x2="860" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8f5eb" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#85d2d2"/>
+      <stop offset=".66" stop-color="#1599b5"/>
+      <stop offset="1" stop-color="#075d79"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="420" y1="0" x2="420" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sea)" d="M365 0h535v520H188c73-77 122-133 104-215-18-80 25-128 73-174C400 96 385 42 365 0Z"/>
+  <path fill="url(#fade)" d="M365 0h535v520H188c73-77 122-133 104-215-18-80 25-128 73-174C400 96 385 42 365 0Z"/>
+  <g stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".92">
+    <path d="M420-30c26 69 44 131 4 190-50 73-79 121-58 191 24 78-22 135-107 221"/>
+    <path d="M465-30c31 72 51 142 6 206-52 75-75 121-53 190 26 81-20 142-106 226"/>
+    <path d="M510-30c36 78 57 150 10 220-52 77-69 122-48 188 28 85-16 149-102 232"/>
+    <path d="M555-30c40 83 63 158 15 232-51 79-64 122-42 187 30 88-13 155-99 237"/>
+    <path d="M600-30c44 87 69 166 20 244-51 80-59 123-36 186 32 92-10 161-96 242"/>
+    <path d="M645-30c49 93 75 174 25 256-50 82-53 123-30 184 35 95-7 168-93 247"/>
+    <path d="M690-30c54 98 82 182 30 268-49 83-47 123-24 183 38 99-4 174-90 252"/>
+    <path d="M735-30c58 103 88 190 35 280-49 84-41 123-18 181 40 103 0 181-87 258"/>
+    <path d="M780-30c63 109 94 198 40 292-48 85-36 122-12 180 43 106 4 187-84 263"/>
+    <path d="M825-30c67 114 100 207 45 304-48 85-30 122-6 178 46 110 8 193-81 268"/>
+    <path d="M870-30c72 119 106 215 50 316-47 86-25 121 0 177 48 113 12 199-78 273"/>
+  </g>
+</svg>
