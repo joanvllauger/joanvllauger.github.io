@@ -89,6 +89,3 @@ Notable contributions include:
 
 These activities combine scientific research, technological development, field observations and knowledge transfer.
 
----
-
-*Last updated: November 2026*
