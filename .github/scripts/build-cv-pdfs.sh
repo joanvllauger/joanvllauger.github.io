@@ -11,6 +11,7 @@ common_args=(
   --to=latex
   --pdf-engine=xelatex
   --template=.github/pdf/cv-template.tex
+  --lua-filter=.github/pdf/table-layout.lua
   --shift-heading-level-by=-1
 )
 
