@@ -89,6 +89,3 @@ Entre les contribucions més destacades hi ha:
 
 Aquestes activitats combinen recerca científica, desenvolupament tecnològic, observacions de camp i transferència de coneixement.
 
----
-
-*Darrera actualització: novembre de 2026*
