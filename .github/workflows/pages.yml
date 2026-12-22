@@ -1,0 +1,54 @@
+name: Generate and publish CV PDFs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.md"
+      - "index_en.md"
+      - "foto_CV_2026_a.jpg"
+      - ".github/pdf/**"
+      - ".github/scripts/build-cv-pdfs.sh"
+      - ".github/workflows/pages.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.md"
+      - "index_en.md"
+      - "foto_CV_2026_a.jpg"
+      - ".github/pdf/**"
+      - ".github/scripts/build-cv-pdfs.sh"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pandoc and XeLaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y \
+            pandoc \
+            texlive-xetex \
+            texlive-latex-extra \
+            texlive-fonts-recommended \
+            fonts-texgyre
+      - name: Generate CV PDFs
+        run: bash .github/scripts/build-cv-pdfs.sh
+      - name: Publish PDFs through legacy Pages source
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pdf/*.pdf
+          if git diff --cached --quiet; then
+            echo "Generated CV PDFs are already up to date."
+            exit 0
+          fi
+          git commit -m "Update generated CV PDFs"
+          git push
